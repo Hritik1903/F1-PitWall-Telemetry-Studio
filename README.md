@@ -46,7 +46,7 @@ By default, F1 PitWall Telemetry Studio stores data outside the repository:
 You can override the root app-data directory with:
 
 ```bash
-export OPEN_PIT_WALL_HOME=/path/to/f1-pitwall-telemetry-studio-data
+export F1_PITWALL_TELEMETRY_STUDIO_HOME=/path/to/f1-pitwall-telemetry-studio-data
 ```
 
 ## Usage
