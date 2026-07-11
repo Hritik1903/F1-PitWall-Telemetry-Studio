@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name="f1-pitwall-telemetry-studio"
+version = "0.1.0"
+description = "CLI race loader for F1-Pitwall-Telemetry-Studio"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Tom Shaw"}]
+keywords = ["formula1", "telemetry", "websocket", "motorsport"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = [
+  "fastf1",
+  "pandas",
+  "matplotlib",
+  "numpy",
+  "questionary",
+  "rich",
+  "websockets",
+]
+
+[project.optional-dependencies]
+dev = [
+  "build",
+  "pytest",
+]
+
+[project.urls]
+Homepage = "https://github.com/Hritik1903/F1-PitWall-Telemetry-Studio"
+Repository = "https://github.com/Hritik1903/F1-PitWall-Telemetry-Studio"
+Issues = "https://github.com/Hritik1903/F1-PitWall-Telemetry-Studio"
+
+[project.scripts]
+f1-pitwall-telemetry-studio="f1_pitwall_telemetry_studio.main:main"
+
+[tool.setuptools.packages.find]
+include=["f1_pitwall_telemetry_studio","f1_pitwall_telemetry_studio.*"]
